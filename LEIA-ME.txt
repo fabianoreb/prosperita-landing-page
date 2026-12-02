@@ -6,6 +6,7 @@
 - `comercio.html`: inteligência tributária, análise fiscal, créditos e reforma tributária.
 - `servicos.html`: contabilidade para prestadores de serviços, NFS-e, fechamento trimestral e Open Finance.
 - `empresas.html`: Departamento Pessoal estratégico e prevenção de riscos trabalhistas.
+- `aplicativo.html`: página exclusiva do aplicativo, com cinco telas reais do fluxo de emissão de NFS-e.
 - `assets/`: identidade visual, imagens reais do aplicativo, estilos e scripts.
 
 ## Como visualizar
@@ -24,3 +25,8 @@ Os formulários e CTAs abrem uma conversa pré-preenchida no WhatsApp comercial 
 
 SEÇÃO DE SISTEMAS
 A página inicial agora apresenta as logos dos sistemas utilizados pela Prosperitá: Domínio Sistemas, Honorarium, MarQ HR, Nibo, SIEG e Infolex. As imagens ficam na pasta assets.
+
+
+## Página do aplicativo
+- `assets/nfse-etapa-1.webp` a `assets/nfse-etapa-5.webp`: capturas reais enviadas para demonstrar o fluxo de emissão de NFS-e.
+- `assets/aplicativo.css`: estilos exclusivos da página do aplicativo.
